@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HyperText for Mac — Privacy Policy / Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 20px;
+    background: #0d0f14; color: #e8eaf0;
+    font-family: 'Segoe UI', -apple-system, sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #333849; }
+  h3 { font-size: 1rem; margin: 22px 0 6px; color: #c9cddc; }
+  p, li { color: #c9cddc; }
+  a { color: #8b8ef5; }
+  code {
+    background: #12141b; border: 1px solid #262a36;
+    padding: 1px 6px; font-family: Consolas, monospace; font-size: 0.9em;
+  }
+  .tarih { color: #646b7a; font-size: 0.88rem; margin-bottom: 28px; }
+  .kutu { background: #12141b; border-left: 3px solid #6366f1; padding: 12px 16px; margin: 18px 0; }
+  .ayrac { margin: 50px 0; border: 0; border-top: 1px solid #333849; }
+  footer { margin-top: 44px; color: #646b7a; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>HyperText for Mac — Privacy Policy</h1>
+<p class="tarih">Last updated: 7 December 2026</p>
+
+<div class="kutu">
+  <strong>Summary:</strong> HyperText keeps no history of what you copy. It reads the
+  clipboard, removes the formatting and writes the plain text straight back. No clipboard
+  content is saved to disk, no account is required, no usage data is collected, and no
+  clipboard content ever leaves your Mac.
+</div>
+
+<h2>What data is stored</h2>
+<p>
+  HyperText does <strong>not</strong> store your clipboard content. Text is processed in
+  memory while you paste and is not written anywhere afterwards. The only file the app
+  creates is:
+</p>
+<ul>
+  <li><strong>Your settings</strong> — the shortcut you chose, whether automatic mode is on, the text cleanup options, the sound setting, whether to start at login and the interface language.</li>
+</ul>
+<p>It lives in the app's own container on your Mac:</p>
+<p><code>~/Library/Containers/com.muhammedturan.hypertext/Data/Library/Application Support/HyperText/</code></p>
+<p>
+  A diagnostic log is written to the same folder only when the app is deliberately started
+  with the <code>HYPERTEXT_DEBUG</code> environment variable set. That log records the
+  length of the processed text and the identifier of the app being pasted into, never the
+  text itself, and it is never sent anywhere.
+</p>
+
+<h2>How your clipboard is handled</h2>
+<p>
+  When you press the shortcut, HyperText reads the text on the clipboard, strips the
+  formatting from it, and puts the plain version back so it can be pasted. If the option
+  is enabled, your original clipboard content is restored a moment later.
+</p>
+<p>
+  In <strong>automatic mode</strong> the app also checks whether the clipboard has changed,
+  so that every copy is cleaned without you pressing anything. It still stores nothing:
+  each copy is processed and immediately forgotten. Copied files, copied pictures and
+  entries that password managers mark as confidential are left untouched. Automatic mode
+  is off unless you turn it on.
+</p>
+
+<h2>Is any data sent elsewhere?</h2>
+<p>
+  <strong>No.</strong> HyperText makes <strong>no network requests at all</strong>. There
+  is no telemetry, analytics, crash reporting or advertising component, and no account to
+  create. The Mac App Store version runs in the App Sandbox without the network
+  permission, so it is not able to connect to the internet.
+</p>
+
+<h2>Permissions and system access</h2>
+<ul>
+  <li><strong>Clipboard access:</strong> the core function; required to read the copied text and write back the plain version.</li>
+  <li>
+    <strong>Global shortcut:</strong> waits for the one combination you chose
+    (<code>⌃⌘V</code>, <code>⌃⌥V</code>, <code>⌥⌘V</code> or <code>⇧⌘V</code>). It does
+    not record keystrokes; macOS tells the app only when that shortcut is pressed.
+  </li>
+  <li>
+    <strong>Accessibility:</strong> used only to send <code>⌘V</code> to the app you are
+    working in, so the cleaned text is pasted for you. Optional: without it the cleaned text
+    is placed on the clipboard and you press <code>⌘V</code> yourself. HyperText does not
+    read or control other apps' windows.
+  </li>
+  <li><strong>Start at login:</strong> registered only if you enable it in Settings.</li>
+</ul>
+
+<h2>How to delete your data</h2>
+<p>
+  Since no clipboard history is kept, there is nothing to erase. To remove your settings,
+  delete the app and then delete its container folder:
+</p>
+<p><code>~/Library/Containers/com.muhammedturan.hypertext/</code></p>
+
+<h2>Children</h2>
+<p>HyperText is not directed at children and does not knowingly collect data from them.</p>
+
+<h2>Changes</h2>
+<p>
+  If this policy changes, this page is updated and the date above is revised.
+</p>
+
+<h2>Contact</h2>
+<p>
+  For questions or requests, open an issue at
+  <a href="https://github.com/muhammedturan/hypertext/issues">github.com/muhammedturan/hypertext/issues</a>.
+  See also the <a href="./">support page</a>.
+</p>
+
+<hr class="ayrac">
+
+<h1>Mac için HyperText — Gizlilik Politikası</h1>
+<p class="tarih">Son güncelleme: 7 Aralık 2026</p>
+
+<div class="kutu">
+  <strong>Özet:</strong> HyperText kopyaladıklarınızın geçmişini tutmaz. Panoyu okur,
+  biçimlendirmeyi kaldırır ve düz metni doğrudan geri yazar. Pano içeriği diske
+  kaydedilmez, hesap açmanız istenmez, kullanım verisi toplanmaz ve pano içeriğiniz
+  Mac'inizden hiçbir zaman çıkmaz.
+</div>
+
+<h2>Hangi veriler saklanıyor?</h2>
+<p>
+  HyperText pano içeriğinizi <strong>saklamaz</strong>. Metin, siz yapıştırırken bellek
+  üzerinde işlenir ve sonrasında hiçbir yere yazılmaz. Uygulamanın oluşturduğu tek dosya
+  şudur:
+</p>
+<ul>
+  <li><strong>Ayarlarınız</strong> — seçtiğiniz kısayol, otomatik modun açık olup olmadığı, metin temizleme seçenekleri, ses ayarı, oturum açılışında başlatma ve arayüz dili.</li>
+</ul>
+<p>Mac'inizde, uygulamanın kendi kabında bulunur:</p>
+<p><code>~/Library/Containers/&lt;uygulama kimliği&gt;/Data/Library/Application Support/HyperText/</code></p>
+<p>
+  Aynı klasöre bir tanılama kaydı yalnızca uygulama bilinçli olarak
+  <code>HYPERTEXT_DEBUG</code> ortam değişkeniyle başlatıldığında yazılır. O kayıt işlenen
+  metnin uzunluğunu ve yapıştırılan uygulamanın kimliğini tutar, metnin kendisini asla
+  tutmaz ve hiçbir yere gönderilmez.
+</p>
+
+<h2>Panonuz nasıl işleniyor?</h2>
+<p>
+  Kısayola bastığınızda HyperText panodaki metni okur, biçimlendirmesini sıyırır ve
+  yapıştırılabilmesi için düz hâlini geri koyar. İlgili seçenek açıksa, özgün pano
+  içeriğiniz kısa bir süre sonra geri yüklenir.
+</p>
+<p>
+  <strong>Otomatik modda</strong> uygulama ayrıca panonun değişip değişmediğine bakar;
+  böylece siz hiçbir tuşa basmadan her kopyalama temizlenir. Bu modda da hiçbir şey
+  saklanmaz: her kopyalama işlenir ve anında unutulur. Kopyalanan dosyalara, kopyalanan
+  resimlere ve parola yöneticilerinin gizli diye işaretlediği kayıtlara dokunulmaz.
+  Otomatik mod, siz açmadıkça kapalıdır.
+</p>
+
+<h2>Veriler dışarı gönderiliyor mu?</h2>
+<p>
+  <strong>Hayır.</strong> HyperText <strong>hiçbir ağ isteği yapmaz</strong>. Uygulamada
+  telemetri, analitik, çökme raporlama veya reklam bileşeni bulunmaz; hesap oluşturmanız
+  gerekmez. Mac App Store sürümü App Sandbox içinde, ağ izni olmadan çalışır; bu yüzden
+  internete bağlanamaz.
+</p>
+
+<h2>İzinler ve sistem erişimi</h2>
+<ul>
+  <li><strong>Pano erişimi:</strong> Uygulamanın temel işlevi; kopyalanan metni okumak ve düz hâlini geri yazmak için gerekir.</li>
+  <li>
+    <strong>Genel kısayol:</strong> Yalnızca sizin seçtiğiniz kombinasyonu bekler
+    (<code>⌃⌘V</code>, <code>⌃⌥V</code>, <code>⌥⌘V</code> veya <code>⇧⌘V</code>). Bastığınız
+    tuşları kaydetmez; macOS uygulamaya yalnızca bu kısayola basıldığını bildirir.
+  </li>
+  <li>
+    <strong>Erişilebilirlik:</strong> Yalnızca temizlenen metnin sizin yerinize
+    yapıştırılması için, çalıştığınız uygulamaya <code>⌘V</code> göndermekte kullanılır.
+    İsteğe bağlıdır: vermezseniz temizlenen metin panoya konur, <code>⌘V</code>'ye kendiniz
+    basarsınız. HyperText başka uygulamaların pencerelerini okumaz ya da denetlemez.
+  </li>
+  <li><strong>Oturum açılışında başlatma:</strong> Yalnızca siz ayarlardan açarsanız kaydedilir.</li>
+</ul>
+
+<h2>Verilerinizi nasıl silersiniz?</h2>
+<p>
+  Pano geçmişi tutulmadığı için silinecek bir kayıt yoktur. Ayarlarınızı kaldırmak için
+  uygulamayı silin, ardından kap klasörünü silin:
+</p>
+<p><code>~/Library/Containers/&lt;uygulama kimliği&gt;/</code></p>
+
+<h2>Çocuklar</h2>
+<p>HyperText çocuklara yönelik bir uygulama değildir ve çocuklardan bilerek veri toplamaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>
+  Bu politika değişirse bu sayfa güncellenir ve yukarıdaki tarih yenilenir.
+</p>
+
+<h2>İletişim</h2>
+<p>
+  Soru ve talepleriniz için
+  <a href="https://github.com/muhammedturan/hypertext/issues">github.com/muhammedturan/hypertext/issues</a> adresinde kayıt açabilirsiniz.
+  <a href="./">Destek sayfasına</a> da bakabilirsiniz.
+</p>
+
+<footer>
+  HyperText
+</footer>
+
+</main>
+</body>
+</html>
